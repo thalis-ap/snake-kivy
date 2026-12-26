@@ -1,0 +1,63 @@
+MainCanvas:
+
+<MainCanvas>:
+    canvas.before:
+        Color:
+            rgba: 0.2, 0.2, 0.2, 0.7
+        Rectangle:
+            size: root.w, root.h
+
+    
+
+    Label:
+        id: score_label2
+        text: root.score_shown2
+        color: 1, 1, 0, 1
+        font_size: dp(30)
+        pos: - dp(30) , - dp(30)
+
+    Label:
+        id: score_label1
+        text: root.score_shown1
+        color: 0, 1, 0, 1
+        font_size: dp(30)
+        pos: dp(root.w) - dp(60), - dp(30)
+
+
+
+    Image:
+        id: fire_img
+        source: 'images/fire.png'
+        size: dp(0), dp(0)
+        pos: dp(root.w), dp(5)
+
+    Image:
+        id: apple
+        source: 'images/apple.png'
+        size: dp(40), dp(40)
+        pos: dp(root.w / 2) - dp(20), dp(root.h / 2) - dp(20)
+
+    Label:
+        id: title_text1
+        color: 0, 1, 0, 1
+        text: "Snake"
+        font_size: dp(50)
+        pos: dp(root.w / 2) - dp(50), dp(520)
+    Label:
+        id: title_text2
+        color: 1, 1, 0, 1
+        text: "Game"
+        font_size: dp(50)
+        pos: dp(root.w / 2) - dp(50), dp(460)
+
+    Label:
+        id: winner_text
+        text: ""
+        font_size: dp(30)
+        pos: dp(root.w / 2) - dp(45), dp(root.h / 2) - dp(30)
+
+    Label:
+        id: game_over_text
+        text: "Click anywhere to play"
+        font_size: dp(30)
+        pos: dp(root.w / 2) - dp(45), dp(150)
